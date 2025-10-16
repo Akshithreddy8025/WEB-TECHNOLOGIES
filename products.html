@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Products - FarmConnect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h2>FarmConnect Farmer Market</h2>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="vendors.html">Vendors</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="community.html">Community</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h2>All Products</h2>
+    <p>Explore our wide range of fresh, organic, and locally sourced produce.</p>
+    <div class="products-grid" id="products-grid"></div>
+  </main>
+
+  <footer>© 2025 FarmConnect | Fresh, Local, Sustainable 🌱</footer>
+
+  <script>
+    const products = [
+      { name: 'Spinach', price: '₹35/kg', img: 'https://images.unsplash.com/photo-1615485290380-6f1b8a9e504a?auto=format&fit=crop&w=500&q=80' },
+      { name: 'Apples', price: '₹80/kg', img: 'https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=500&q=80' },
+      { name: 'Cucumbers', price: '₹30/kg', img: 'https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?auto=format&fit=crop&w=500&q=80' },
+      { name: 'Potatoes', price: '₹20/kg', img: 'https://images.unsplash.com/photo-1590080875831-87cb6dd49443?auto=format&fit=crop&w=500&q=80' }
+    ];
+    const grid = document.getElementById('products-grid');
+    products.forEach(p => {
+      grid.innerHTML += `
+        <div class="product-card">
+          <img src="${p.img}" alt="${p.name}" />
+          <h3>${p.name}</h3>
+          <span>${p.price}</span>
+        </div>
+      `;
+    });
+  </script>
+</body>
+</html>
